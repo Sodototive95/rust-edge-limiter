@@ -1,0 +1,7 @@
+[package]
+name = "rust-edge-limiter"
+version = "0.1.0"
+edition = "2024"
+description = "Zero-dependency concurrent HTTP health-check and token-bucket rate-limiter in Rust."
+
+[dependencies]
